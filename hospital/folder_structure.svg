@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 950" width="500" height="950">
+    <!-- Light gray background like the example image -->
+    <rect width="100%" height="100%" fill="#f5f5f5" rx="8" ry="8"/>
+    
+    <text x="30" y="40" font-family="Consolas, Courier New, monospace" font-size="16" fill="#333" xml:space="preserve">
+<tspan x="30" dy="0">MedAssist-AI-Hospital-Chatbot/</tspan>
+<tspan x="30" dy="24">|</tspan>
+<tspan x="30" dy="24">├── run.py</tspan>
+<tspan x="30" dy="24">├── requirements.txt</tspan>
+<tspan x="30" dy="24">├── seed_db.py</tspan>
+<tspan x="30" dy="24">├── .env</tspan>
+<tspan x="30" dy="24">├── er_diagram.html</tspan>
+<tspan x="30" dy="24">|</tspan>
+<tspan x="30" dy="24">├── app/</tspan>
+<tspan x="30" dy="24">|   ├── main.py</tspan>
+<tspan x="30" dy="24">|   ├── __init__.py</tspan>
+<tspan x="30" dy="24">|   |</tspan>
+<tspan x="30" dy="24">|   ├── core/</tspan>
+<tspan x="30" dy="24">|   |   ├── chatbot.py</tspan>
+<tspan x="30" dy="24">|   |   ├── vector_db.py</tspan>
+<tspan x="30" dy="24">|   |   └── __init__.py</tspan>
+<tspan x="30" dy="24">|   |</tspan>
+<tspan x="30" dy="24">|   ├── models/</tspan>
+<tspan x="30" dy="24">|   |   ├── database.py</tspan>
+<tspan x="30" dy="24">|   |   └── __init__.py</tspan>
+<tspan x="30" dy="24">|   |</tspan>
+<tspan x="30" dy="24">|   └── services/</tspan>
+<tspan x="30" dy="24">|       ├── groq_service.py</tspan>
+<tspan x="30" dy="24">|       └── __init__.py</tspan>
+<tspan x="30" dy="24">|</tspan>
+<tspan x="30" dy="24">├── frontend/</tspan>
+<tspan x="30" dy="24">|   ├── index.html</tspan>
+<tspan x="30" dy="24">|   ├── auth.html</tspan>
+<tspan x="30" dy="24">|   ├── app.js</tspan>
+<tspan x="30" dy="24">|   ├── style.css</tspan>
+<tspan x="30" dy="24">|   |</tspan>
+<tspan x="30" dy="24">|   └── admin/</tspan>
+<tspan x="30" dy="24">|       └── index.html</tspan>
+<tspan x="30" dy="24">|</tspan>
+<tspan x="30" dy="24">└── frontend-v2/</tspan>
+<tspan x="30" dy="24">    ├── package.json</tspan>
+<tspan x="30" dy="24">    ├── next.config.ts</tspan>
+<tspan x="30" dy="24">    ├── src/</tspan>
+<tspan x="30" dy="24">    └── public/</tspan>
+    </text>
+</svg>

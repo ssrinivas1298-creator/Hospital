@@ -1,0 +1,15 @@
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+Flask-JWT-Extended
+python-dotenv
+requests
+scikit-learn
+numpy
+httpx
+pydantic
+openai
+twilio
+PyMySQL
+langdetect
+googletrans==4.0.0-rc1
